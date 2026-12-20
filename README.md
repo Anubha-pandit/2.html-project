@@ -23,7 +23,7 @@ Open `index.html` in a browser.
 
 ## About me
 
-I am Anubha Pandit, a 4th-semester BTech Information Technology student at UCET, Hazaribagh, actively working on improving my web development skills.
+I am Anubha Pandit, a third-year BTech Information Technology student at UCET, Hazaribagh, actively working on improving my web development skills.
 
 ## Live portfolio
 
